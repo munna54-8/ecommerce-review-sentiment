@@ -28,4 +28,4 @@ Star ratings tell you *how* users feel, not *why*. This project pulls real Googl
 Python, Pandas, google-play-scraper, Gemini API, Chart.js
 
 ## Dashboard
-[paste your GitHub Pages link here once live]
+https://munna54-8.github.io/ecommerce-review-sentiment/dashboard/ecommerce_review_dashboard.html
